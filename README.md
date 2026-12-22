@@ -5,9 +5,14 @@
 I build machine learning systems that combine model evaluation,
 explainability and reliable application engineering.
 
-🎓 MSc Machine Learning & Artificial Intelligence  
-📍 London, United Kingdom  
-🔗 [LinkedIn](https://www.linkedin.com/in/daryn-shaidarov-a968382a1/)
+MSc Machine Learning & Artificial Intelligence  
+London, United Kingdom  
+[LinkedIn](https://www.linkedin.com/in/daryn-shaidarov-a968382a1/)
+
+<div align="center">
+  <img src="output/bonsai.gif" width="384" alt="My pixel bonsai" />
+  <p>Growing with every contribution</p>
+</div>
 
 ## Tech Stack
 
