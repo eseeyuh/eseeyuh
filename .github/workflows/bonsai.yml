@@ -1,16 +1,49 @@
-name: Grow Pixel Bonsai
+              from datetime import datetime, timedelta, timezone
+              now = datetime.now(timezone.utc)
+              fmt = lambda d: d.strftime("%Y-%m-%dT%H:%M:%SZ")
+              query = """query($login:String!, $from:DateTime!, $to:DateTime!) {
+                user(login:$login) { contributionsCollection(from:$from,to:$to) {
+                  totalCommitContributions
+                } }
+              }"""
+              payload = {"query": query, "variables": {
+                  "login": os.environ["GITHUB_REPOSITORY_OWNER"],
+                  "from": fmt(now-timedelta(days=364)), "to": fmt(now)}}
+              request = urllib.request.Request(
+                  "https://api.github.com/graphql",
+                  data=json.dumps(payload).encode(),
+                  headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+                           "Content-Type": "application/json", "User-Agent": "pixel-island"})
+              with urllib.request.urlopen(request, timeout=45) as response:
+                  result = json.load(response)
+              if result.get("errors") or not result.get("data", {}).get("user"):
+                  raise RuntimeError("GitHub GraphQL failed: " + json.dumps(result.get("errors", [])))
+              return result["data"]["user"]["contributionsCollection"]["totalCommitContributions"]
 
-on:
-  schedule:
-    - cron: '0 3 * * *'
-  workflow_dispatch:
 
-permissions:
-  contents: write
+          def save(commits):
+              out = Path("output")
+              out.mkdir(exist_ok=True)
+              frames = [render(i, commits) for i in range(FRAMES)]
+              frames[0].save(out / "bonsai.png", transparency=0)
+              frames[0].save(out / "bonsai.gif", save_all=True, append_images=frames[1:],
+                             duration=100, loop=0, transparency=0, disposal=2, optimize=False)
+              print(f"Rendered pixel island using {commits} commits in the last year.")
 
-jobs:
-  grow:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: egorthinks/git-bonsai@665258cab3f304cfb33a96fc7bf108cec1f452f3
+
+          if __name__ == "__main__":
+              save(int(os.environ["PREVIEW_COMMITS"]) if "PREVIEW_COMMITS" in os.environ else get_commits())
+          PY
+
+      - name: Commit generated artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/bonsai.gif output/bonsai.png
+          if git diff --cached --quiet; then
+            echo "Artwork is unchanged"
+            exit 0
+          fi
+          git commit -m "Update pixel mandarin island"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
