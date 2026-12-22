@@ -10,7 +10,7 @@ London, United Kingdom
 [LinkedIn](https://www.linkedin.com/in/daryn-shaidarov-a968382a1/)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/eseeyuh/eseeyuh/main/output/bonsai.gif?v=2" width="500" alt="Pixel Mandarin Island" />
+  <img src="output/mandarin-island.gif" width="500" alt="Pixel Mandarin Island" />
   <p>Growing with every commit 🌱</p>
 </div>
 

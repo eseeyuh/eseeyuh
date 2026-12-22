@@ -377,7 +377,7 @@ jobs:
               out.mkdir(exist_ok=True)
               frames = [render(i, commits) for i in range(FRAMES)]
               frames[0].save(out / "bonsai.png", transparency=0)
-              frames[0].save(out / "bonsai.gif", save_all=True, append_images=frames[1:],
+              frames[0].save(out / "mandarin-island.gif", save_all=True, append_images=frames[1:],
                              duration=100, loop=0, transparency=0, disposal=2, optimize=False)
               print(f"Rendered pixel island using {commits} commits in the last year.")
 
@@ -390,7 +390,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output/bonsai.gif output/bonsai.png
+          git add output/mandarin-island.gif output/bonsai.png
           if git diff --cached --quiet; then
             echo "Artwork is unchanged"
             exit 0
