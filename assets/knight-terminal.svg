@@ -2706,16 +2706,21 @@
 <path d="M 358 79 H 824" stroke="#418671" stroke-width="1.5"/>
 <text x="358" y="113" font-size="14" fill="#78958b">Role</text>
 <text x="458" y="113" font-size="14" fill="#d7e5df">Machine Learning Engineer</text>
+
 <text x="358" y="142" font-size="14" fill="#78958b">Focus</text>
 <text x="458" y="142" font-size="14" fill="#d7e5df">Reliable ML / Explainable AI</text>
+
 <text x="358" y="171" font-size="14" fill="#78958b">ML</text>
 <text x="458" y="171" font-size="14" fill="#d7e5df">LightGBM / scikit-learn / SHAP</text>
-  <text x="358" y="171" font-size="14" fill="#78958b">Methods</text>
-<text x="458" y="171" font-size="14" fill="#d7e5df">Temporal Features / Conformal Prediction</text>
-<text x="358" y="200" font-size="14" fill="#78958b">Backend</text>
-<text x="458" y="200" font-size="14" fill="#d7e5df">FastAPI / PostgreSQL / Docker</text>
-<text x="358" y="229" font-size="14" fill="#78958b">Tools</text>
-<text x="458" y="229" font-size="14" fill="#d7e5df">Git / pytest</text>
+
+<text x="358" y="200" font-size="14" fill="#78958b">Methods</text>
+<text x="458" y="200" font-size="14" fill="#d7e5df">Temporal Features / Conformal Prediction</text>
+
+<text x="358" y="229" font-size="14" fill="#78958b">Backend</text>
+<text x="458" y="229" font-size="14" fill="#d7e5df">FastAPI / PostgreSQL / Docker</text>
+
+<text x="358" y="258" font-size="14" fill="#78958b">Tools</text>
+<text x="458" y="258" font-size="14" fill="#d7e5df">Git / pytest</text>
 <path d="M 358 282 H 824" stroke="#303b35" stroke-width="1"/>
 <text x="358" y="307" font-size="13" font-weight="bold" fill="#83ddbd">GITHUB ACTIVITY</text>
 <!-- PROFILE_STATS_START -->
