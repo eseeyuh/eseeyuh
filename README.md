@@ -1,4 +1,4 @@
-![A knight drawn in text characters beside Daryn’s machine learning profile](./assets/knight-terminal.svg)
+![Machine Learning Engineer](./assets/knight-terminal-v2.svg)
 
 ## Featured Projects
 
