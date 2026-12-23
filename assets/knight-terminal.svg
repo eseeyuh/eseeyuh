@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="444" viewBox="0 0 860 444" role="img" aria-labelledby="title desc">
 <title id="title">Daryn Shaidarov — Machine Learning Engineer</title>
-<desc id="desc">A knight drawn from monospaced characters beside a terminal-style profile.</desc>
+<desc id="desc">A knight drawn from monospaced characters with a flaming sword and rising embers, beside a terminal-style profile.</desc>
 <style>
 @media (prefers-color-scheme: light) {
   text[fill="#397460"] { fill: #acc1b5; }
@@ -2090,8 +2090,8 @@
 <text x="106.0" y="298.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="110.0" y="298.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="114.0" y="298.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="118.0" y="298.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="122.0" y="298.0" font-size="6.6" fill="#95e2c7">#</text>
+<text x="118.0" y="298.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="122.0" y="298.0" font-size="6.6" fill="#ffca62">#</text>
 <text x="126.0" y="298.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="130.0" y="298.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="134.0" y="298.0" font-size="6.6" fill="#95e2c7">#</text>
@@ -2146,10 +2146,10 @@
 <text x="106.0" y="303.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="110.0" y="303.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="114.0" y="303.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="118.0" y="303.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="122.0" y="303.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="126.0" y="303.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="130.0" y="303.0" font-size="6.6" fill="#95e2c7">#</text>
+<text x="118.0" y="303.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="122.0" y="303.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="126.0" y="303.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="130.0" y="303.0" font-size="6.6" fill="#ffca62">#</text>
 <text x="134.0" y="303.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="138.0" y="303.0" font-size="6.6" fill="#73c9aa">#</text>
 <text x="142.0" y="303.0" font-size="6.6" fill="#95e2c7">#</text>
@@ -2201,11 +2201,11 @@
 <text x="110.0" y="308.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="114.0" y="308.0" font-size="6.6" fill="#95e2c7">%</text>
 <text x="118.0" y="308.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="122.0" y="308.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="126.0" y="308.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="130.0" y="308.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="134.0" y="308.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="138.0" y="308.0" font-size="6.6" fill="#73c9aa">*</text>
+<text x="122.0" y="308.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="126.0" y="308.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="130.0" y="308.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="134.0" y="308.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="138.0" y="308.0" font-size="6.6" fill="#ffa437">*</text>
 <text x="142.0" y="308.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="146.0" y="308.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="150.0" y="308.0" font-size="6.6" fill="#c5ffe7">@</text>
@@ -2250,11 +2250,11 @@
 <text x="118.0" y="313.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="122.0" y="313.0" font-size="6.6" fill="#95e2c7">%</text>
 <text x="126.0" y="313.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="130.0" y="313.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="134.0" y="313.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="138.0" y="313.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="142.0" y="313.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="146.0" y="313.0" font-size="6.6" fill="#95e2c7">#</text>
+<text x="130.0" y="313.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="134.0" y="313.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="138.0" y="313.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="142.0" y="313.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="146.0" y="313.0" font-size="6.6" fill="#ffca62">#</text>
 <text x="150.0" y="313.0" font-size="6.6" fill="#c5ffe7">@</text>
 <text x="154.0" y="313.0" font-size="6.6" fill="#c5ffe7">@</text>
 <text x="158.0" y="313.0" font-size="6.6" fill="#95e2c7">#</text>
@@ -2295,11 +2295,11 @@
 <text x="126.0" y="318.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="130.0" y="318.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="134.0" y="318.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="138.0" y="318.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="142.0" y="318.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="146.0" y="318.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="150.0" y="318.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="154.0" y="318.0" font-size="6.6" fill="#c5ffe7">@</text>
+<text x="138.0" y="318.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="142.0" y="318.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="146.0" y="318.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="150.0" y="318.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="154.0" y="318.0" font-size="6.6" fill="#ffe697">@</text>
 <text x="158.0" y="318.0" font-size="6.6" fill="#57ae90">=</text>
 <text x="162.0" y="318.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="166.0" y="318.0" font-size="6.6" fill="#73c9aa">*</text>
@@ -2334,11 +2334,11 @@
 <text x="134.0" y="323.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="138.0" y="323.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="142.0" y="323.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="146.0" y="323.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="150.0" y="323.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="154.0" y="323.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="158.0" y="323.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="162.0" y="323.0" font-size="6.6" fill="#95e2c7">#</text>
+<text x="146.0" y="323.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="150.0" y="323.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="154.0" y="323.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="158.0" y="323.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="162.0" y="323.0" font-size="6.6" fill="#ffca62">#</text>
 <text x="166.0" y="323.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="170.0" y="323.0" font-size="6.6" fill="#95e2c7">%</text>
 <text x="174.0" y="323.0" font-size="6.6" fill="#95e2c7">#</text>
@@ -2369,12 +2369,12 @@
 <text x="142.0" y="328.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="146.0" y="328.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="150.0" y="328.0" font-size="6.6" fill="#73c9aa">+</text>
-<text x="154.0" y="328.0" font-size="6.6" fill="#73c9aa">+</text>
-<text x="158.0" y="328.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="162.0" y="328.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="166.0" y="328.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="170.0" y="328.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="174.0" y="328.0" font-size="6.6" fill="#95e2c7">#</text>
+<text x="154.0" y="328.0" font-size="6.6" fill="#ffa437">+</text>
+<text x="158.0" y="328.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="162.0" y="328.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="166.0" y="328.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="170.0" y="328.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="174.0" y="328.0" font-size="6.6" fill="#ffca62">#</text>
 <text x="178.0" y="328.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="182.0" y="328.0" font-size="6.6" fill="#c5ffe7">%</text>
 <text x="186.0" y="328.0" font-size="6.6" fill="#c5ffe7">%</text>
@@ -2405,11 +2405,11 @@
 <text x="154.0" y="333.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="158.0" y="333.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="162.0" y="333.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="166.0" y="333.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="170.0" y="333.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="174.0" y="333.0" font-size="6.6" fill="#c5ffe7">%</text>
-<text x="178.0" y="333.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="182.0" y="333.0" font-size="6.6" fill="#95e2c7">#</text>
+<text x="166.0" y="333.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="170.0" y="333.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="174.0" y="333.0" font-size="6.6" fill="#ffe697">%</text>
+<text x="178.0" y="333.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="182.0" y="333.0" font-size="6.6" fill="#ffca62">#</text>
 <text x="186.0" y="333.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="190.0" y="333.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="194.0" y="333.0" font-size="6.6" fill="#95e2c7">#</text>
@@ -2440,11 +2440,11 @@
 <text x="162.0" y="338.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="166.0" y="338.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="170.0" y="338.0" font-size="6.6" fill="#73c9aa">+</text>
-<text x="174.0" y="338.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="178.0" y="338.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="182.0" y="338.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="186.0" y="338.0" font-size="6.6" fill="#c5ffe7">%</text>
-<text x="190.0" y="338.0" font-size="6.6" fill="#c5ffe7">@</text>
+<text x="174.0" y="338.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="178.0" y="338.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="182.0" y="338.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="186.0" y="338.0" font-size="6.6" fill="#ffe697">%</text>
+<text x="190.0" y="338.0" font-size="6.6" fill="#ffe697">@</text>
 <text x="194.0" y="338.0" font-size="6.6" fill="#c5ffe7">%</text>
 <text x="198.0" y="338.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="202.0" y="338.0" font-size="6.6" fill="#c5ffe7">%</text>
@@ -2475,11 +2475,11 @@
 <text x="170.0" y="343.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="174.0" y="343.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="178.0" y="343.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="182.0" y="343.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="186.0" y="343.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="190.0" y="343.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="194.0" y="343.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="198.0" y="343.0" font-size="6.6" fill="#73c9aa">*</text>
+<text x="182.0" y="343.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="186.0" y="343.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="190.0" y="343.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="194.0" y="343.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="198.0" y="343.0" font-size="6.6" fill="#ffa437">*</text>
 <text x="202.0" y="343.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="206.0" y="343.0" font-size="6.6" fill="#c5ffe7">%</text>
 <text x="210.0" y="343.0" font-size="6.6" fill="#95e2c7">%</text>
@@ -2506,11 +2506,11 @@
 <text x="178.0" y="348.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="182.0" y="348.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="186.0" y="348.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="190.0" y="348.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="194.0" y="348.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="198.0" y="348.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="202.0" y="348.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="206.0" y="348.0" font-size="6.6" fill="#95e2c7">#</text>
+<text x="190.0" y="348.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="194.0" y="348.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="198.0" y="348.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="202.0" y="348.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="206.0" y="348.0" font-size="6.6" fill="#ffca62">#</text>
 <text x="210.0" y="348.0" font-size="6.6" fill="#95e2c7">%</text>
 <text x="214.0" y="348.0" font-size="6.6" fill="#95e2c7">%</text>
 <text x="218.0" y="348.0" font-size="6.6" fill="#95e2c7">#</text>
@@ -2534,11 +2534,11 @@
 <text x="186.0" y="353.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="190.0" y="353.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="194.0" y="353.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="198.0" y="353.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="202.0" y="353.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="206.0" y="353.0" font-size="6.6" fill="#c5ffe7">%</text>
-<text x="210.0" y="353.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="214.0" y="353.0" font-size="6.6" fill="#95e2c7">%</text>
+<text x="198.0" y="353.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="202.0" y="353.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="206.0" y="353.0" font-size="6.6" fill="#ffe697">%</text>
+<text x="210.0" y="353.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="214.0" y="353.0" font-size="6.6" fill="#ffca62">%</text>
 <text x="218.0" y="353.0" font-size="6.6" fill="#43967b">:</text>
 <text x="94.0" y="358.0" font-size="6.6" fill="#57ae90">-</text>
 <text x="98.0" y="358.0" font-size="6.6" fill="#43967b">:</text>
@@ -2557,9 +2557,9 @@
 <text x="194.0" y="358.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="198.0" y="358.0" font-size="6.6" fill="#57ae90">=</text>
 <text x="202.0" y="358.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="206.0" y="358.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="210.0" y="358.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="214.0" y="358.0" font-size="6.6" fill="#c5ffe7">@</text>
+<text x="206.0" y="358.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="210.0" y="358.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="214.0" y="358.0" font-size="6.6" fill="#ffe697">@</text>
 <text x="94.0" y="363.0" font-size="6.6" fill="#43967b">-</text>
 <text x="98.0" y="363.0" font-size="6.6" fill="#43967b">-</text>
 <text x="102.0" y="363.0" font-size="6.6" fill="#57ae90">-</text>
@@ -2577,10 +2577,10 @@
 <text x="202.0" y="363.0" font-size="6.6" fill="#57ae90">=</text>
 <text x="206.0" y="363.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="210.0" y="363.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="214.0" y="363.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="218.0" y="363.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="222.0" y="363.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="226.0" y="363.0" font-size="6.6" fill="#57ae90">=</text>
+<text x="214.0" y="363.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="218.0" y="363.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="222.0" y="363.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="226.0" y="363.0" font-size="6.6" fill="#ff8020">=</text>
 <text x="94.0" y="368.0" font-size="6.6" fill="#43967b">:</text>
 <text x="98.0" y="368.0" font-size="6.6" fill="#43967b">:</text>
 <text x="102.0" y="368.0" font-size="6.6" fill="#43967b">:</text>
@@ -2597,9 +2597,9 @@
 <text x="214.0" y="368.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="218.0" y="368.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="222.0" y="368.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="226.0" y="368.0" font-size="6.6" fill="#c5ffe7">%</text>
-<text x="230.0" y="368.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="234.0" y="368.0" font-size="6.6" fill="#73c9aa">+</text>
+<text x="226.0" y="368.0" font-size="6.6" fill="#ffe697">%</text>
+<text x="230.0" y="368.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="234.0" y="368.0" font-size="6.6" fill="#ffa437">+</text>
 <text x="94.0" y="373.0" font-size="6.6" fill="#43967b">:</text>
 <text x="98.0" y="373.0" font-size="6.6" fill="#57ae90">=</text>
 <text x="102.0" y="373.0" font-size="6.6" fill="#43967b">-</text>
@@ -2614,11 +2614,11 @@
 <text x="214.0" y="373.0" font-size="6.6" fill="#397460">.</text>
 <text x="218.0" y="373.0" font-size="6.6" fill="#57ae90">+</text>
 <text x="222.0" y="373.0" font-size="6.6" fill="#73c9aa">+</text>
-<text x="226.0" y="373.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="230.0" y="373.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="234.0" y="373.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="238.0" y="373.0" font-size="6.6" fill="#c5ffe7">@</text>
-<text x="242.0" y="373.0" font-size="6.6" fill="#95e2c7">#</text>
+<text x="226.0" y="373.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="230.0" y="373.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="234.0" y="373.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="238.0" y="373.0" font-size="6.6" fill="#ffe697">@</text>
+<text x="242.0" y="373.0" font-size="6.6" fill="#ffca62">#</text>
 <text x="94.0" y="378.0" font-size="6.6" fill="#43967b">:</text>
 <text x="98.0" y="378.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="102.0" y="378.0" font-size="6.6" fill="#57ae90">=</text>
@@ -2631,12 +2631,12 @@
 <text x="130.0" y="378.0" font-size="6.6" fill="#73c9aa">*</text>
 <text x="226.0" y="378.0" font-size="6.6" fill="#43967b">:</text>
 <text x="230.0" y="378.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="234.0" y="378.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="238.0" y="378.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="242.0" y="378.0" font-size="6.6" fill="#c5ffe7">%</text>
-<text x="246.0" y="378.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="250.0" y="378.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="254.0" y="378.0" font-size="6.6" fill="#397460">.</text>
+<text x="234.0" y="378.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="238.0" y="378.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="242.0" y="378.0" font-size="6.6" fill="#ffe697">%</text>
+<text x="246.0" y="378.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="250.0" y="378.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="254.0" y="378.0" font-size="6.6" fill="#cc5118">.</text>
 <text x="98.0" y="383.0" font-size="6.6" fill="#57ae90">+</text>
 <text x="102.0" y="383.0" font-size="6.6" fill="#57ae90">+</text>
 <text x="106.0" y="383.0" font-size="6.6" fill="#57ae90">=</text>
@@ -2646,12 +2646,12 @@
 <text x="122.0" y="383.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="126.0" y="383.0" font-size="6.6" fill="#95e2c7">#</text>
 <text x="238.0" y="383.0" font-size="6.6" fill="#73c9aa">+</text>
-<text x="242.0" y="383.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="246.0" y="383.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="250.0" y="383.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="254.0" y="383.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="258.0" y="383.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="262.0" y="383.0" font-size="6.6" fill="#397460">.</text>
+<text x="242.0" y="383.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="246.0" y="383.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="250.0" y="383.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="254.0" y="383.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="258.0" y="383.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="262.0" y="383.0" font-size="6.6" fill="#cc5118">.</text>
 <text x="98.0" y="388.0" font-size="6.6" fill="#43967b">-</text>
 <text x="102.0" y="388.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="106.0" y="388.0" font-size="6.6" fill="#57ae90">+</text>
@@ -2660,46 +2660,46 @@
 <text x="118.0" y="388.0" font-size="6.6" fill="#57ae90">+</text>
 <text x="122.0" y="388.0" font-size="6.6" fill="#95e2c7">%</text>
 <text x="246.0" y="388.0" font-size="6.6" fill="#57ae90">=</text>
-<text x="250.0" y="388.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="254.0" y="388.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="258.0" y="388.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="262.0" y="388.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="266.0" y="388.0" font-size="6.6" fill="#73c9aa">+</text>
-<text x="270.0" y="388.0" font-size="6.6" fill="#43967b">:</text>
+<text x="250.0" y="388.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="254.0" y="388.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="258.0" y="388.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="262.0" y="388.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="266.0" y="388.0" font-size="6.6" fill="#ffa437">+</text>
+<text x="270.0" y="388.0" font-size="6.6" fill="#ef651c">:</text>
 <text x="102.0" y="393.0" font-size="6.6" fill="#57ae90">-</text>
 <text x="106.0" y="393.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="110.0" y="393.0" font-size="6.6" fill="#57ae90">=</text>
 <text x="114.0" y="393.0" font-size="6.6" fill="#73c9aa">+</text>
 <text x="118.0" y="393.0" font-size="6.6" fill="#43967b">:</text>
-<text x="258.0" y="393.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="262.0" y="393.0" font-size="6.6" fill="#95e2c7">%</text>
-<text x="266.0" y="393.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="270.0" y="393.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="274.0" y="393.0" font-size="6.6" fill="#57ae90">=</text>
-<text x="278.0" y="393.0" font-size="6.6" fill="#397460">:</text>
-<text x="266.0" y="398.0" font-size="6.6" fill="#43967b">-</text>
-<text x="270.0" y="398.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="274.0" y="398.0" font-size="6.6" fill="#95e2c7">#</text>
-<text x="278.0" y="398.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="282.0" y="398.0" font-size="6.6" fill="#57ae90">+</text>
-<text x="286.0" y="398.0" font-size="6.6" fill="#57ae90">-</text>
-<text x="290.0" y="398.0" font-size="6.6" fill="#397460">.</text>
-<text x="278.0" y="403.0" font-size="6.6" fill="#73c9aa">+</text>
-<text x="282.0" y="403.0" font-size="6.6" fill="#73c9aa">*</text>
-<text x="286.0" y="403.0" font-size="6.6" fill="#73c9aa">+</text>
-<text x="290.0" y="403.0" font-size="6.6" fill="#57ae90">+</text>
-<text x="294.0" y="403.0" font-size="6.6" fill="#43967b">-</text>
-<text x="298.0" y="403.0" font-size="6.6" fill="#397460">.</text>
-<text x="286.0" y="408.0" font-size="6.6" fill="#397460">:</text>
-<text x="290.0" y="408.0" font-size="6.6" fill="#57ae90">+</text>
-<text x="294.0" y="408.0" font-size="6.6" fill="#57ae90">=</text>
-<text x="298.0" y="408.0" font-size="6.6" fill="#57ae90">=</text>
-<text x="302.0" y="408.0" font-size="6.6" fill="#43967b">-</text>
-<text x="306.0" y="408.0" font-size="6.6" fill="#397460">.</text>
-<text x="298.0" y="413.0" font-size="6.6" fill="#43967b">:</text>
-<text x="302.0" y="413.0" font-size="6.6" fill="#57ae90">=</text>
-<text x="306.0" y="413.0" font-size="6.6" fill="#43967b">-</text>
-<text x="310.0" y="413.0" font-size="6.6" fill="#397460">.</text>
+<text x="258.0" y="393.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="262.0" y="393.0" font-size="6.6" fill="#ffca62">%</text>
+<text x="266.0" y="393.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="270.0" y="393.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="274.0" y="393.0" font-size="6.6" fill="#ff8020">=</text>
+<text x="278.0" y="393.0" font-size="6.6" fill="#cc5118">:</text>
+<text x="266.0" y="398.0" font-size="6.6" fill="#ef651c">-</text>
+<text x="270.0" y="398.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="274.0" y="398.0" font-size="6.6" fill="#ffca62">#</text>
+<text x="278.0" y="398.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="282.0" y="398.0" font-size="6.6" fill="#ff8020">+</text>
+<text x="286.0" y="398.0" font-size="6.6" fill="#ff8020">-</text>
+<text x="290.0" y="398.0" font-size="6.6" fill="#cc5118">.</text>
+<text x="278.0" y="403.0" font-size="6.6" fill="#ffa437">+</text>
+<text x="282.0" y="403.0" font-size="6.6" fill="#ffa437">*</text>
+<text x="286.0" y="403.0" font-size="6.6" fill="#ffa437">+</text>
+<text x="290.0" y="403.0" font-size="6.6" fill="#ff8020">+</text>
+<text x="294.0" y="403.0" font-size="6.6" fill="#ef651c">-</text>
+<text x="298.0" y="403.0" font-size="6.6" fill="#cc5118">.</text>
+<text x="286.0" y="408.0" font-size="6.6" fill="#cc5118">:</text>
+<text x="290.0" y="408.0" font-size="6.6" fill="#ff8020">+</text>
+<text x="294.0" y="408.0" font-size="6.6" fill="#ff8020">=</text>
+<text x="298.0" y="408.0" font-size="6.6" fill="#ff8020">=</text>
+<text x="302.0" y="408.0" font-size="6.6" fill="#ef651c">-</text>
+<text x="306.0" y="408.0" font-size="6.6" fill="#cc5118">.</text>
+<text x="298.0" y="413.0" font-size="6.6" fill="#ef651c">:</text>
+<text x="302.0" y="413.0" font-size="6.6" fill="#ff8020">=</text>
+<text x="306.0" y="413.0" font-size="6.6" fill="#ef651c">-</text>
+<text x="310.0" y="413.0" font-size="6.6" fill="#cc5118">.</text>
 <text x="358" y="64" font-size="21" font-weight="bold" fill="#83ddbd">eseeyuh@github:~</text>
 <path d="M 358 79 H 824" stroke="#418671" stroke-width="1.5"/>
 <text x="358" y="113" font-size="14" fill="#78958b">Role</text>
@@ -2725,4 +2725,807 @@
 <text x="585" y="402" font-size="14" fill="#d7e5df">369</text>
 <!-- PROFILE_STATS_END -->
 </g>
+<!-- KNIGHT_SOUL_FIRE_START -->
+<style>
+.ksf-still { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .ksf-motion, .ksf-particles { display: none; }
+  .ksf-still { display: inline; }
+}
+@media (prefers-color-scheme: light) {
+text[fill="#cc5118"] { fill: #893b19; }
+text[fill="#ef651c"] { fill: #a54516; }
+text[fill="#ff8020"] { fill: #b74e0c; }
+text[fill="#ffa437"] { fill: #bd520b; }
+text[fill="#ffca62"] { fill: #a34a0b; }
+text[fill="#ffe697"] { fill: #8b370b; }
+}
+</style>
+<g class="ksf-motion" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="6.6" aria-hidden="true">
+<g opacity="1">
+<animate attributeName="opacity" values="1;0;0;0" keyTimes="0;.25;.5;.75" calcMode="discrete" dur="1.6s" repeatCount="indefinite"/>
+<text x="126" y="298" fill="#ffca62">#</text>
+<text x="126" y="303" fill="#ffe697">%</text>
+<text x="130" y="298" fill="#ffa437">#</text>
+<text x="130" y="303" fill="#ffe697">#</text>
+<text x="138" y="303" fill="#ffa437">#</text>
+<text x="138" y="308" fill="#ffa437">*</text>
+<text x="142" y="298" fill="#ff8020">#</text>
+<text x="142" y="303" fill="#ffa437">#</text>
+<text x="142" y="308" fill="#ffca62">#</text>
+<text x="146" y="303" fill="#ff8020">*</text>
+<text x="146" y="308" fill="#ffa437">*</text>
+<text x="146" y="313" fill="#ffca62">#</text>
+<text x="150" y="313" fill="#ffca62">@</text>
+<text x="154" y="308" fill="#ff8020">@</text>
+<text x="154" y="313" fill="#ffca62">@</text>
+<text x="154" y="318" fill="#ffca62">@</text>
+<text x="158" y="308" fill="#ff8020">#</text>
+<text x="158" y="313" fill="#ffca62">#</text>
+<text x="158" y="318" fill="#ffe697">=</text>
+<text x="162" y="308" fill="#ff8020">*</text>
+<text x="162" y="313" fill="#ffa437">*</text>
+<text x="162" y="318" fill="#ffca62">*</text>
+<text x="162" y="323" fill="#ffe697">#</text>
+<text x="166" y="318" fill="#ffa437">*</text>
+<text x="166" y="323" fill="#ffca62">#</text>
+<text x="170" y="323" fill="#ffa437">%</text>
+<text x="170" y="328" fill="#ffe697">%</text>
+<text x="174" y="318" fill="#ffa437">%</text>
+<text x="174" y="323" fill="#ffca62">#</text>
+<text x="174" y="328" fill="#ffca62">#</text>
+<text x="178" y="318" fill="#ff8020">%</text>
+<text x="178" y="323" fill="#ffca62">%</text>
+<text x="178" y="328" fill="#ffca62">#</text>
+<text x="178" y="333" fill="#ffe697">%</text>
+<text x="182" y="318" fill="#ffa437">%</text>
+<text x="182" y="323" fill="#ffa437">#</text>
+<text x="182" y="328" fill="#ffca62">%</text>
+<text x="182" y="333" fill="#ffe697">#</text>
+<text x="186" y="323" fill="#ff8020">%</text>
+<text x="186" y="328" fill="#ffa437">%</text>
+<text x="186" y="333" fill="#ffca62">#</text>
+<text x="190" y="333" fill="#ff8020">#</text>
+<text x="190" y="338" fill="#ffca62">@</text>
+<text x="194" y="333" fill="#ff8020">#</text>
+<text x="194" y="338" fill="#ffca62">%</text>
+<text x="198" y="328" fill="#ff8020">#</text>
+<text x="198" y="333" fill="#ffca62">%</text>
+<text x="198" y="338" fill="#ffca62">#</text>
+<text x="198" y="343" fill="#ffe697">*</text>
+<text x="202" y="323" fill="#ff8020">#</text>
+<text x="202" y="328" fill="#ffa437">%</text>
+<text x="202" y="333" fill="#ffca62">%</text>
+<text x="202" y="338" fill="#ffca62">%</text>
+<text x="202" y="343" fill="#ffe697">#</text>
+<text x="206" y="333" fill="#ffca62">#</text>
+<text x="206" y="338" fill="#ffca62">%</text>
+<text x="206" y="343" fill="#ffca62">%</text>
+<text x="206" y="348" fill="#ffe697">#</text>
+<text x="210" y="338" fill="#ffa437">%</text>
+<text x="210" y="343" fill="#ffa437">%</text>
+<text x="210" y="348" fill="#ffca62">%</text>
+<text x="214" y="348" fill="#ffa437">%</text>
+<text x="214" y="353" fill="#ffe697">%</text>
+<text x="218" y="348" fill="#ffa437">#</text>
+<text x="218" y="353" fill="#ffca62">:</text>
+<text x="222" y="343" fill="#ffa437">*</text>
+<text x="222" y="348" fill="#ffa437">*</text>
+<text x="222" y="353" fill="#ffca62">%</text>
+<text x="222" y="358" fill="#ffe697">@</text>
+<text x="226" y="338" fill="#ff8020">*</text>
+<text x="226" y="343" fill="#ffa437">*</text>
+<text x="226" y="348" fill="#ffa437">*</text>
+<text x="226" y="353" fill="#ffe697">@</text>
+<text x="226" y="358" fill="#ffe697">%</text>
+<text x="230" y="343" fill="#ffa437">*</text>
+<text x="230" y="348" fill="#ffca62">%</text>
+<text x="230" y="353" fill="#ffa437">*</text>
+<text x="230" y="358" fill="#ffe697">%</text>
+<text x="230" y="363" fill="#ffe697">@</text>
+<text x="234" y="353" fill="#ff8020">%</text>
+<text x="234" y="358" fill="#ffa437">*</text>
+<text x="234" y="363" fill="#ffca62">%</text>
+<text x="238" y="358" fill="#ffca62">#</text>
+<text x="238" y="363" fill="#ffca62">@</text>
+<text x="238" y="368" fill="#ffe697">#</text>
+<text x="242" y="348" fill="#ff8020">#</text>
+<text x="242" y="353" fill="#ffa437">#</text>
+<text x="242" y="358" fill="#ffa437">+</text>
+<text x="242" y="363" fill="#ffe697">#</text>
+<text x="242" y="368" fill="#ffe697">#</text>
+<text x="246" y="348" fill="#ff8020">*</text>
+<text x="246" y="353" fill="#ffa437">%</text>
+<text x="246" y="358" fill="#ffa437">+</text>
+<text x="246" y="363" fill="#ffca62">%</text>
+<text x="246" y="368" fill="#ffe697">#</text>
+<text x="250" y="358" fill="#ff8020">#</text>
+<text x="250" y="363" fill="#ffa437">#</text>
+<text x="250" y="368" fill="#ffca62">%</text>
+<text x="250" y="373" fill="#ffe697">#</text>
+<text x="254" y="368" fill="#ffa437">*</text>
+<text x="254" y="373" fill="#ffa437">+</text>
+<text x="258" y="373" fill="#ffa437">*</text>
+<text x="258" y="378" fill="#ffe697">#</text>
+<text x="262" y="368" fill="#ffa437">*</text>
+<text x="262" y="373" fill="#ffca62">*</text>
+<text x="262" y="378" fill="#ffe697">@</text>
+<text x="266" y="358" fill="#ffa437">+</text>
+<text x="266" y="363" fill="#ff8020">%</text>
+<text x="266" y="368" fill="#ffa437">+</text>
+<text x="266" y="373" fill="#ffa437">*</text>
+<text x="266" y="378" fill="#ffca62">%</text>
+<text x="266" y="383" fill="#ffe697">#</text>
+<text x="270" y="363" fill="#ff8020">#</text>
+<text x="270" y="368" fill="#ffa437">#</text>
+<text x="270" y="373" fill="#ffa437">%</text>
+<text x="270" y="378" fill="#ffca62">#</text>
+<text x="270" y="383" fill="#ffe697">%</text>
+<text x="274" y="378" fill="#ffa437">%</text>
+<text x="274" y="383" fill="#ffca62">@</text>
+<text x="274" y="388" fill="#ffe697">#</text>
+<text x="278" y="383" fill="#ffa437">#</text>
+<text x="278" y="388" fill="#ffca62">%</text>
+<text x="282" y="383" fill="#ffa437">%</text>
+<text x="282" y="388" fill="#ffa437">+</text>
+<text x="282" y="393" fill="#ffe697">@</text>
+<text x="286" y="378" fill="#ff8020">*</text>
+<text x="286" y="383" fill="#ffca62">%</text>
+<text x="286" y="388" fill="#ffca62">@</text>
+<text x="286" y="393" fill="#ffe697">%</text>
+<text x="290" y="383" fill="#ffa437">*</text>
+<text x="290" y="388" fill="#ffa437">*</text>
+<text x="290" y="393" fill="#ffca62">%</text>
+<text x="290" y="398" fill="#ffe697">.</text>
+<text x="294" y="393" fill="#ffa437">%</text>
+<text x="294" y="398" fill="#ffe697">%</text>
+<text x="298" y="398" fill="#ffca62">#</text>
+<text x="302" y="403" fill="#ffca62">*</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.25;.5;.75" calcMode="discrete" dur="1.6s" repeatCount="indefinite"/>
+<text x="118" y="298" fill="#ffa437">%</text>
+<text x="122" y="298" fill="#ffa437">#</text>
+<text x="126" y="293" fill="#ff8020">#</text>
+<text x="126" y="298" fill="#ffca62">#</text>
+<text x="126" y="303" fill="#ffe697">%</text>
+<text x="130" y="298" fill="#ffa437">#</text>
+<text x="130" y="303" fill="#ffe697">#</text>
+<text x="138" y="308" fill="#ffa437">*</text>
+<text x="142" y="303" fill="#ffa437">#</text>
+<text x="142" y="308" fill="#ffa437">#</text>
+<text x="146" y="303" fill="#ffa437">*</text>
+<text x="146" y="308" fill="#ffa437">*</text>
+<text x="146" y="313" fill="#ffca62">#</text>
+<text x="150" y="308" fill="#ff8020">@</text>
+<text x="150" y="313" fill="#ffca62">@</text>
+<text x="154" y="313" fill="#ffa437">@</text>
+<text x="154" y="318" fill="#ffca62">@</text>
+<text x="158" y="313" fill="#ffa437">#</text>
+<text x="158" y="318" fill="#ffca62">=</text>
+<text x="162" y="308" fill="#ff8020">*</text>
+<text x="162" y="313" fill="#ffa437">*</text>
+<text x="162" y="318" fill="#ffca62">*</text>
+<text x="162" y="323" fill="#ffe697">#</text>
+<text x="166" y="313" fill="#ff8020">+</text>
+<text x="166" y="318" fill="#ffca62">*</text>
+<text x="166" y="323" fill="#ffe697">#</text>
+<text x="170" y="323" fill="#ffca62">%</text>
+<text x="170" y="328" fill="#ffe697">%</text>
+<text x="174" y="323" fill="#ffa437">#</text>
+<text x="174" y="328" fill="#ffca62">#</text>
+<text x="178" y="323" fill="#ffa437">%</text>
+<text x="178" y="328" fill="#ffca62">#</text>
+<text x="178" y="333" fill="#ffe697">%</text>
+<text x="182" y="318" fill="#ffa437">%</text>
+<text x="182" y="323" fill="#ffa437">#</text>
+<text x="182" y="328" fill="#ffca62">%</text>
+<text x="182" y="333" fill="#ffe697">#</text>
+<text x="186" y="318" fill="#ffa437">#</text>
+<text x="186" y="323" fill="#ffa437">%</text>
+<text x="186" y="328" fill="#ffca62">%</text>
+<text x="186" y="333" fill="#ffca62">#</text>
+<text x="190" y="328" fill="#ff8020">%</text>
+<text x="190" y="333" fill="#ffa437">#</text>
+<text x="190" y="338" fill="#ffca62">@</text>
+<text x="194" y="338" fill="#ffca62">%</text>
+<text x="198" y="328" fill="#ff8020">#</text>
+<text x="198" y="333" fill="#ffca62">%</text>
+<text x="198" y="338" fill="#ffca62">#</text>
+<text x="198" y="343" fill="#ffe697">*</text>
+<text x="202" y="323" fill="#ff8020">#</text>
+<text x="202" y="328" fill="#ffa437">%</text>
+<text x="202" y="333" fill="#ffca62">%</text>
+<text x="202" y="338" fill="#ffca62">%</text>
+<text x="202" y="343" fill="#ffe697">#</text>
+<text x="206" y="333" fill="#ffca62">#</text>
+<text x="206" y="338" fill="#ffca62">%</text>
+<text x="206" y="343" fill="#ffca62">%</text>
+<text x="206" y="348" fill="#ffe697">#</text>
+<text x="210" y="343" fill="#ffa437">%</text>
+<text x="210" y="348" fill="#ffca62">%</text>
+<text x="214" y="348" fill="#ff8020">%</text>
+<text x="214" y="353" fill="#ffe697">%</text>
+<text x="218" y="343" fill="#ffa437">%</text>
+<text x="218" y="348" fill="#ffca62">#</text>
+<text x="218" y="353" fill="#ffca62">:</text>
+<text x="222" y="338" fill="#ff8020">%</text>
+<text x="222" y="343" fill="#ffca62">#</text>
+<text x="222" y="348" fill="#ffa437">*</text>
+<text x="222" y="353" fill="#ffe697">@</text>
+<text x="222" y="358" fill="#ffe697">@</text>
+<text x="226" y="338" fill="#ff8020">*</text>
+<text x="226" y="343" fill="#ffa437">*</text>
+<text x="226" y="348" fill="#ffa437">*</text>
+<text x="226" y="353" fill="#ffe697">@</text>
+<text x="226" y="358" fill="#ffe697">%</text>
+<text x="230" y="348" fill="#ffa437">#</text>
+<text x="230" y="353" fill="#ffa437">*</text>
+<text x="230" y="358" fill="#ffca62">%</text>
+<text x="230" y="363" fill="#ffe697">@</text>
+<text x="234" y="353" fill="#ff8020">%</text>
+<text x="234" y="358" fill="#ffa437">*</text>
+<text x="234" y="363" fill="#ffca62">%</text>
+<text x="238" y="353" fill="#ffa437">#</text>
+<text x="238" y="358" fill="#ffca62">#</text>
+<text x="238" y="363" fill="#ffe697">%</text>
+<text x="238" y="368" fill="#ffe697">#</text>
+<text x="242" y="348" fill="#ffa437">%</text>
+<text x="242" y="353" fill="#ffa437">#</text>
+<text x="242" y="358" fill="#ffca62">*</text>
+<text x="242" y="363" fill="#ffe697">#</text>
+<text x="242" y="368" fill="#ffe697">#</text>
+<text x="246" y="353" fill="#ffa437">%</text>
+<text x="246" y="358" fill="#ffa437">+</text>
+<text x="246" y="363" fill="#ffca62">%</text>
+<text x="246" y="368" fill="#ffe697">#</text>
+<text x="250" y="363" fill="#ffa437">#</text>
+<text x="250" y="368" fill="#ffca62">%</text>
+<text x="250" y="373" fill="#ffe697">#</text>
+<text x="254" y="368" fill="#ff8020">+</text>
+<text x="254" y="373" fill="#ffa437">+</text>
+<text x="258" y="368" fill="#ffa437">*</text>
+<text x="258" y="373" fill="#ffa437">*</text>
+<text x="258" y="378" fill="#ffe697">#</text>
+<text x="262" y="363" fill="#ffa437">+</text>
+<text x="262" y="368" fill="#ffa437">*</text>
+<text x="262" y="373" fill="#ffca62">*</text>
+<text x="262" y="378" fill="#ffe697">@</text>
+<text x="266" y="358" fill="#ffa437">+</text>
+<text x="266" y="363" fill="#ffa437">+</text>
+<text x="266" y="368" fill="#ffa437">+</text>
+<text x="266" y="373" fill="#ffca62">#</text>
+<text x="266" y="378" fill="#ffca62">%</text>
+<text x="266" y="383" fill="#ffe697">#</text>
+<text x="270" y="363" fill="#ff8020">#</text>
+<text x="270" y="368" fill="#ffca62">%</text>
+<text x="270" y="373" fill="#ffca62">@</text>
+<text x="270" y="378" fill="#ffca62">#</text>
+<text x="270" y="383" fill="#ffe697">%</text>
+<text x="274" y="378" fill="#ffa437">%</text>
+<text x="274" y="383" fill="#ffca62">@</text>
+<text x="274" y="388" fill="#ffe697">#</text>
+<text x="278" y="383" fill="#ffa437">#</text>
+<text x="278" y="388" fill="#ffca62">%</text>
+<text x="282" y="388" fill="#ffa437">+</text>
+<text x="282" y="393" fill="#ffe697">@</text>
+<text x="286" y="383" fill="#ffa437">#</text>
+<text x="286" y="388" fill="#ffca62">@</text>
+<text x="286" y="393" fill="#ffe697">%</text>
+<text x="290" y="378" fill="#ff8020">%</text>
+<text x="290" y="383" fill="#ffca62">#</text>
+<text x="290" y="388" fill="#ffa437">*</text>
+<text x="290" y="393" fill="#ffe697">%</text>
+<text x="290" y="398" fill="#ffe697">.</text>
+<text x="294" y="383" fill="#ff8020">%</text>
+<text x="294" y="388" fill="#ffa437">#</text>
+<text x="294" y="393" fill="#ffca62">@</text>
+<text x="294" y="398" fill="#ffe697">%</text>
+<text x="298" y="393" fill="#ff8020">+</text>
+<text x="298" y="398" fill="#ffca62">#</text>
+<text x="302" y="403" fill="#ffca62">*</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.25;.5;.75" calcMode="discrete" dur="1.6s" repeatCount="indefinite"/>
+<text x="126" y="298" fill="#ffa437">#</text>
+<text x="126" y="303" fill="#ffe697">%</text>
+<text x="130" y="298" fill="#ffa437">#</text>
+<text x="130" y="303" fill="#ffe697">#</text>
+<text x="134" y="303" fill="#ffa437">*</text>
+<text x="138" y="308" fill="#ffa437">*</text>
+<text x="142" y="308" fill="#ff8020">#</text>
+<text x="146" y="308" fill="#ffa437">*</text>
+<text x="146" y="313" fill="#ffca62">#</text>
+<text x="150" y="308" fill="#ffa437">@</text>
+<text x="150" y="313" fill="#ffe697">@</text>
+<text x="154" y="313" fill="#ffa437">@</text>
+<text x="154" y="318" fill="#ffca62">@</text>
+<text x="158" y="313" fill="#ffa437">#</text>
+<text x="158" y="318" fill="#ffca62">=</text>
+<text x="162" y="308" fill="#ff8020">*</text>
+<text x="162" y="313" fill="#ffa437">*</text>
+<text x="162" y="318" fill="#ffca62">*</text>
+<text x="162" y="323" fill="#ffe697">#</text>
+<text x="166" y="313" fill="#ffa437">+</text>
+<text x="166" y="318" fill="#ffca62">*</text>
+<text x="166" y="323" fill="#ffe697">#</text>
+<text x="170" y="318" fill="#ffa437">#</text>
+<text x="170" y="323" fill="#ffca62">%</text>
+<text x="170" y="328" fill="#ffe697">%</text>
+<text x="174" y="323" fill="#ffca62">#</text>
+<text x="174" y="328" fill="#ffca62">#</text>
+<text x="178" y="318" fill="#ff8020">%</text>
+<text x="178" y="323" fill="#ffca62">%</text>
+<text x="178" y="328" fill="#ffca62">#</text>
+<text x="178" y="333" fill="#ffe697">%</text>
+<text x="182" y="313" fill="#ffa437">#</text>
+<text x="182" y="318" fill="#ffa437">%</text>
+<text x="182" y="323" fill="#ffa437">#</text>
+<text x="182" y="328" fill="#ffca62">%</text>
+<text x="182" y="333" fill="#ffe697">#</text>
+<text x="186" y="323" fill="#ff8020">%</text>
+<text x="186" y="328" fill="#ffa437">%</text>
+<text x="186" y="333" fill="#ffca62">#</text>
+<text x="190" y="333" fill="#ffa437">#</text>
+<text x="190" y="338" fill="#ffca62">@</text>
+<text x="194" y="333" fill="#ffa437">#</text>
+<text x="194" y="338" fill="#ffe697">%</text>
+<text x="198" y="323" fill="#ffa437">%</text>
+<text x="198" y="328" fill="#ffa437">#</text>
+<text x="198" y="333" fill="#ffca62">%</text>
+<text x="198" y="338" fill="#ffca62">#</text>
+<text x="198" y="343" fill="#ffe697">*</text>
+<text x="202" y="328" fill="#ffa437">%</text>
+<text x="202" y="333" fill="#ffca62">%</text>
+<text x="202" y="338" fill="#ffca62">%</text>
+<text x="202" y="343" fill="#ffe697">#</text>
+<text x="206" y="338" fill="#ffa437">%</text>
+<text x="206" y="343" fill="#ffa437">%</text>
+<text x="206" y="348" fill="#ffe697">#</text>
+<text x="210" y="348" fill="#ffca62">%</text>
+<text x="214" y="343" fill="#ff8020">%</text>
+<text x="214" y="348" fill="#ffa437">%</text>
+<text x="214" y="353" fill="#ffe697">%</text>
+<text x="218" y="338" fill="#ffa437">#</text>
+<text x="218" y="343" fill="#ffca62">%</text>
+<text x="218" y="348" fill="#ffca62">#</text>
+<text x="218" y="353" fill="#ffe697">:</text>
+<text x="222" y="338" fill="#ffa437">+</text>
+<text x="222" y="343" fill="#ffca62">#</text>
+<text x="222" y="348" fill="#ffa437">*</text>
+<text x="222" y="353" fill="#ffe697">@</text>
+<text x="222" y="358" fill="#ffe697">@</text>
+<text x="226" y="343" fill="#ff8020">+</text>
+<text x="226" y="348" fill="#ffa437">*</text>
+<text x="226" y="353" fill="#ffe697">@</text>
+<text x="226" y="358" fill="#ffe697">%</text>
+<text x="230" y="353" fill="#ff8020">+</text>
+<text x="230" y="358" fill="#ffca62">%</text>
+<text x="230" y="363" fill="#ffe697">@</text>
+<text x="234" y="353" fill="#ff8020">%</text>
+<text x="234" y="358" fill="#ffa437">*</text>
+<text x="234" y="363" fill="#ffca62">%</text>
+<text x="238" y="353" fill="#ffa437">#</text>
+<text x="238" y="358" fill="#ffca62">#</text>
+<text x="238" y="363" fill="#ffe697">%</text>
+<text x="238" y="368" fill="#ffe697">#</text>
+<text x="242" y="348" fill="#ffa437">%</text>
+<text x="242" y="353" fill="#ffa437">#</text>
+<text x="242" y="358" fill="#ffca62">*</text>
+<text x="242" y="363" fill="#ffe697">#</text>
+<text x="242" y="368" fill="#ffe697">#</text>
+<text x="246" y="348" fill="#ff8020">*</text>
+<text x="246" y="353" fill="#ffa437">%</text>
+<text x="246" y="358" fill="#ffa437">+</text>
+<text x="246" y="363" fill="#ffca62">%</text>
+<text x="246" y="368" fill="#ffe697">#</text>
+<text x="250" y="353" fill="#ffa437">+</text>
+<text x="250" y="358" fill="#ffa437">%</text>
+<text x="250" y="363" fill="#ffa437">#</text>
+<text x="250" y="368" fill="#ffca62">%</text>
+<text x="250" y="373" fill="#ffe697">#</text>
+<text x="254" y="368" fill="#ffa437">*</text>
+<text x="254" y="373" fill="#ffca62">*</text>
+<text x="258" y="373" fill="#ffa437">*</text>
+<text x="258" y="378" fill="#ffe697">#</text>
+<text x="262" y="368" fill="#ff8020">+</text>
+<text x="262" y="373" fill="#ffca62">*</text>
+<text x="262" y="378" fill="#ffe697">@</text>
+<text x="266" y="363" fill="#ff8020">%</text>
+<text x="266" y="368" fill="#ffa437">+</text>
+<text x="266" y="373" fill="#ffa437">*</text>
+<text x="266" y="378" fill="#ffca62">%</text>
+<text x="266" y="383" fill="#ffe697">#</text>
+<text x="270" y="358" fill="#ff8020">%</text>
+<text x="270" y="363" fill="#ff8020">#</text>
+<text x="270" y="368" fill="#ffca62">%</text>
+<text x="270" y="373" fill="#ffca62">@</text>
+<text x="270" y="378" fill="#ffca62">#</text>
+<text x="270" y="383" fill="#ffe697">%</text>
+<text x="274" y="363" fill="#ffa437">+</text>
+<text x="274" y="368" fill="#ffa437">#</text>
+<text x="274" y="373" fill="#ffa437">+</text>
+<text x="274" y="378" fill="#ffca62">@</text>
+<text x="274" y="383" fill="#ffe697">%</text>
+<text x="274" y="388" fill="#ffe697">#</text>
+<text x="278" y="378" fill="#ffa437">%</text>
+<text x="278" y="383" fill="#ffca62">%</text>
+<text x="278" y="388" fill="#ffe697">%</text>
+<text x="282" y="383" fill="#ffa437">%</text>
+<text x="282" y="388" fill="#ffa437">+</text>
+<text x="282" y="393" fill="#ffe697">@</text>
+<text x="286" y="388" fill="#ffa437">%</text>
+<text x="286" y="393" fill="#ffca62">@</text>
+<text x="290" y="383" fill="#ffa437">*</text>
+<text x="290" y="388" fill="#ffa437">*</text>
+<text x="290" y="393" fill="#ffca62">%</text>
+<text x="290" y="398" fill="#ffe697">.</text>
+<text x="294" y="383" fill="#ff8020">%</text>
+<text x="294" y="388" fill="#ffa437">#</text>
+<text x="294" y="393" fill="#ffca62">@</text>
+<text x="294" y="398" fill="#ffe697">%</text>
+<text x="298" y="393" fill="#ff8020">+</text>
+<text x="298" y="398" fill="#ffca62">#</text>
+<text x="302" y="403" fill="#ffca62">*</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;0;1" keyTimes="0;.25;.5;.75" calcMode="discrete" dur="1.6s" repeatCount="indefinite"/>
+<text x="126" y="303" fill="#ffca62">%</text>
+<text x="130" y="298" fill="#ffa437">#</text>
+<text x="130" y="303" fill="#ffe697">#</text>
+<text x="134" y="303" fill="#ffa437">*</text>
+<text x="138" y="308" fill="#ffa437">*</text>
+<text x="142" y="308" fill="#ffa437">#</text>
+<text x="146" y="303" fill="#ffa437">*</text>
+<text x="146" y="308" fill="#ffa437">*</text>
+<text x="146" y="313" fill="#ffca62">#</text>
+<text x="150" y="308" fill="#ff8020">@</text>
+<text x="150" y="313" fill="#ffca62">@</text>
+<text x="154" y="313" fill="#ffa437">@</text>
+<text x="154" y="318" fill="#ffca62">@</text>
+<text x="158" y="313" fill="#ffca62">#</text>
+<text x="158" y="318" fill="#ffe697">=</text>
+<text x="162" y="308" fill="#ffa437">*</text>
+<text x="162" y="313" fill="#ffa437">*</text>
+<text x="162" y="318" fill="#ffca62">*</text>
+<text x="162" y="323" fill="#ffe697">#</text>
+<text x="166" y="318" fill="#ffa437">*</text>
+<text x="166" y="323" fill="#ffe697">#</text>
+<text x="170" y="318" fill="#ffa437">#</text>
+<text x="170" y="323" fill="#ffca62">%</text>
+<text x="170" y="328" fill="#ffe697">%</text>
+<text x="174" y="318" fill="#ffa437">%</text>
+<text x="174" y="323" fill="#ffca62">#</text>
+<text x="174" y="328" fill="#ffe697">#</text>
+<text x="178" y="313" fill="#ffa437">%</text>
+<text x="178" y="318" fill="#ffa437">%</text>
+<text x="178" y="323" fill="#ffca62">%</text>
+<text x="178" y="328" fill="#ffca62">#</text>
+<text x="178" y="333" fill="#ffe697">%</text>
+<text x="182" y="318" fill="#ff8020">%</text>
+<text x="182" y="323" fill="#ffa437">#</text>
+<text x="182" y="328" fill="#ffa437">%</text>
+<text x="182" y="333" fill="#ffe697">#</text>
+<text x="186" y="328" fill="#ff8020">%</text>
+<text x="186" y="333" fill="#ffa437">#</text>
+<text x="190" y="333" fill="#ffa437">#</text>
+<text x="190" y="338" fill="#ffca62">@</text>
+<text x="194" y="333" fill="#ffa437">#</text>
+<text x="194" y="338" fill="#ffe697">%</text>
+<text x="198" y="323" fill="#ffa437">%</text>
+<text x="198" y="328" fill="#ffa437">#</text>
+<text x="198" y="333" fill="#ffca62">%</text>
+<text x="198" y="338" fill="#ffca62">#</text>
+<text x="198" y="343" fill="#ffe697">*</text>
+<text x="202" y="328" fill="#ffa437">%</text>
+<text x="202" y="333" fill="#ffa437">%</text>
+<text x="202" y="338" fill="#ffca62">%</text>
+<text x="202" y="343" fill="#ffca62">#</text>
+<text x="206" y="338" fill="#ffa437">%</text>
+<text x="206" y="343" fill="#ffa437">%</text>
+<text x="206" y="348" fill="#ffe697">#</text>
+<text x="210" y="343" fill="#ff8020">%</text>
+<text x="210" y="348" fill="#ffca62">%</text>
+<text x="214" y="348" fill="#ff8020">%</text>
+<text x="214" y="353" fill="#ffe697">%</text>
+<text x="218" y="343" fill="#ffa437">%</text>
+<text x="218" y="348" fill="#ffca62">#</text>
+<text x="218" y="353" fill="#ffca62">:</text>
+<text x="222" y="338" fill="#ff8020">%</text>
+<text x="222" y="343" fill="#ffca62">#</text>
+<text x="222" y="348" fill="#ffa437">*</text>
+<text x="222" y="353" fill="#ffe697">@</text>
+<text x="222" y="358" fill="#ffe697">@</text>
+<text x="226" y="338" fill="#ff8020">*</text>
+<text x="226" y="343" fill="#ffa437">*</text>
+<text x="226" y="348" fill="#ffca62">#</text>
+<text x="226" y="353" fill="#ffe697">@</text>
+<text x="226" y="358" fill="#ffe697">%</text>
+<text x="230" y="343" fill="#ff8020">+</text>
+<text x="230" y="348" fill="#ffca62">%</text>
+<text x="230" y="353" fill="#ffa437">*</text>
+<text x="230" y="358" fill="#ffe697">%</text>
+<text x="230" y="363" fill="#ffe697">@</text>
+<text x="234" y="353" fill="#ffa437">+</text>
+<text x="234" y="358" fill="#ffa437">*</text>
+<text x="234" y="363" fill="#ffca62">%</text>
+<text x="238" y="358" fill="#ffca62">#</text>
+<text x="238" y="363" fill="#ffca62">@</text>
+<text x="238" y="368" fill="#ffe697">#</text>
+<text x="242" y="353" fill="#ffa437">#</text>
+<text x="242" y="358" fill="#ffa437">+</text>
+<text x="242" y="363" fill="#ffe697">#</text>
+<text x="242" y="368" fill="#ffe697">#</text>
+<text x="246" y="353" fill="#ffa437">%</text>
+<text x="246" y="358" fill="#ffa437">+</text>
+<text x="246" y="363" fill="#ffca62">%</text>
+<text x="246" y="368" fill="#ffe697">#</text>
+<text x="250" y="348" fill="#ffa437">#</text>
+<text x="250" y="353" fill="#ffa437">+</text>
+<text x="250" y="358" fill="#ffa437">%</text>
+<text x="250" y="363" fill="#ffca62">%</text>
+<text x="250" y="368" fill="#ffca62">%</text>
+<text x="250" y="373" fill="#ffe697">#</text>
+<text x="254" y="358" fill="#ff8020">*</text>
+<text x="254" y="363" fill="#ff8020">#</text>
+<text x="254" y="368" fill="#ffca62">#</text>
+<text x="254" y="373" fill="#ffca62">*</text>
+<text x="258" y="373" fill="#ffa437">*</text>
+<text x="258" y="378" fill="#ffe697">#</text>
+<text x="262" y="373" fill="#ffa437">+</text>
+<text x="262" y="378" fill="#ffe697">@</text>
+<text x="266" y="368" fill="#ffa437">+</text>
+<text x="266" y="373" fill="#ffa437">*</text>
+<text x="266" y="378" fill="#ffca62">%</text>
+<text x="266" y="383" fill="#ffe697">#</text>
+<text x="270" y="363" fill="#ff8020">#</text>
+<text x="270" y="368" fill="#ffca62">%</text>
+<text x="270" y="373" fill="#ffca62">@</text>
+<text x="270" y="378" fill="#ffca62">#</text>
+<text x="270" y="383" fill="#ffe697">%</text>
+<text x="274" y="368" fill="#ff8020">*</text>
+<text x="274" y="373" fill="#ff8020">%</text>
+<text x="274" y="378" fill="#ffa437">%</text>
+<text x="274" y="383" fill="#ffe697">%</text>
+<text x="274" y="388" fill="#ffe697">#</text>
+<text x="278" y="383" fill="#ffa437">#</text>
+<text x="278" y="388" fill="#ffca62">%</text>
+<text x="282" y="388" fill="#ff8020">%</text>
+<text x="282" y="393" fill="#ffe697">@</text>
+<text x="286" y="383" fill="#ffa437">#</text>
+<text x="286" y="388" fill="#ffca62">@</text>
+<text x="286" y="393" fill="#ffe697">%</text>
+<text x="290" y="383" fill="#ffa437">*</text>
+<text x="290" y="388" fill="#ffa437">*</text>
+<text x="290" y="393" fill="#ffca62">%</text>
+<text x="290" y="398" fill="#ffe697">.</text>
+<text x="294" y="388" fill="#ffa437">#</text>
+<text x="294" y="393" fill="#ffa437">%</text>
+<text x="294" y="398" fill="#ffe697">%</text>
+<text x="298" y="398" fill="#ffa437">*</text>
+<text x="302" y="403" fill="#ffa437">+</text>
+</g>
+</g>
+<g class="ksf-still" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="6.6" aria-hidden="true">
+<text x="126" y="298" fill="#ffca62">#</text>
+<text x="126" y="303" fill="#ffe697">%</text>
+<text x="130" y="298" fill="#ffa437">#</text>
+<text x="130" y="303" fill="#ffe697">#</text>
+<text x="138" y="303" fill="#ffa437">#</text>
+<text x="138" y="308" fill="#ffa437">*</text>
+<text x="142" y="298" fill="#ff8020">#</text>
+<text x="142" y="303" fill="#ffa437">#</text>
+<text x="142" y="308" fill="#ffca62">#</text>
+<text x="146" y="303" fill="#ff8020">*</text>
+<text x="146" y="308" fill="#ffa437">*</text>
+<text x="146" y="313" fill="#ffca62">#</text>
+<text x="150" y="313" fill="#ffca62">@</text>
+<text x="154" y="308" fill="#ff8020">@</text>
+<text x="154" y="313" fill="#ffca62">@</text>
+<text x="154" y="318" fill="#ffca62">@</text>
+<text x="158" y="308" fill="#ff8020">#</text>
+<text x="158" y="313" fill="#ffca62">#</text>
+<text x="158" y="318" fill="#ffe697">=</text>
+<text x="162" y="308" fill="#ff8020">*</text>
+<text x="162" y="313" fill="#ffa437">*</text>
+<text x="162" y="318" fill="#ffca62">*</text>
+<text x="162" y="323" fill="#ffe697">#</text>
+<text x="166" y="318" fill="#ffa437">*</text>
+<text x="166" y="323" fill="#ffca62">#</text>
+<text x="170" y="323" fill="#ffa437">%</text>
+<text x="170" y="328" fill="#ffe697">%</text>
+<text x="174" y="318" fill="#ffa437">%</text>
+<text x="174" y="323" fill="#ffca62">#</text>
+<text x="174" y="328" fill="#ffca62">#</text>
+<text x="178" y="318" fill="#ff8020">%</text>
+<text x="178" y="323" fill="#ffca62">%</text>
+<text x="178" y="328" fill="#ffca62">#</text>
+<text x="178" y="333" fill="#ffe697">%</text>
+<text x="182" y="318" fill="#ffa437">%</text>
+<text x="182" y="323" fill="#ffa437">#</text>
+<text x="182" y="328" fill="#ffca62">%</text>
+<text x="182" y="333" fill="#ffe697">#</text>
+<text x="186" y="323" fill="#ff8020">%</text>
+<text x="186" y="328" fill="#ffa437">%</text>
+<text x="186" y="333" fill="#ffca62">#</text>
+<text x="190" y="333" fill="#ff8020">#</text>
+<text x="190" y="338" fill="#ffca62">@</text>
+<text x="194" y="333" fill="#ff8020">#</text>
+<text x="194" y="338" fill="#ffca62">%</text>
+<text x="198" y="328" fill="#ff8020">#</text>
+<text x="198" y="333" fill="#ffca62">%</text>
+<text x="198" y="338" fill="#ffca62">#</text>
+<text x="198" y="343" fill="#ffe697">*</text>
+<text x="202" y="323" fill="#ff8020">#</text>
+<text x="202" y="328" fill="#ffa437">%</text>
+<text x="202" y="333" fill="#ffca62">%</text>
+<text x="202" y="338" fill="#ffca62">%</text>
+<text x="202" y="343" fill="#ffe697">#</text>
+<text x="206" y="333" fill="#ffca62">#</text>
+<text x="206" y="338" fill="#ffca62">%</text>
+<text x="206" y="343" fill="#ffca62">%</text>
+<text x="206" y="348" fill="#ffe697">#</text>
+<text x="210" y="338" fill="#ffa437">%</text>
+<text x="210" y="343" fill="#ffa437">%</text>
+<text x="210" y="348" fill="#ffca62">%</text>
+<text x="214" y="348" fill="#ffa437">%</text>
+<text x="214" y="353" fill="#ffe697">%</text>
+<text x="218" y="348" fill="#ffa437">#</text>
+<text x="218" y="353" fill="#ffca62">:</text>
+<text x="222" y="343" fill="#ffa437">*</text>
+<text x="222" y="348" fill="#ffa437">*</text>
+<text x="222" y="353" fill="#ffca62">%</text>
+<text x="222" y="358" fill="#ffe697">@</text>
+<text x="226" y="338" fill="#ff8020">*</text>
+<text x="226" y="343" fill="#ffa437">*</text>
+<text x="226" y="348" fill="#ffa437">*</text>
+<text x="226" y="353" fill="#ffe697">@</text>
+<text x="226" y="358" fill="#ffe697">%</text>
+<text x="230" y="343" fill="#ffa437">*</text>
+<text x="230" y="348" fill="#ffca62">%</text>
+<text x="230" y="353" fill="#ffa437">*</text>
+<text x="230" y="358" fill="#ffe697">%</text>
+<text x="230" y="363" fill="#ffe697">@</text>
+<text x="234" y="353" fill="#ff8020">%</text>
+<text x="234" y="358" fill="#ffa437">*</text>
+<text x="234" y="363" fill="#ffca62">%</text>
+<text x="238" y="358" fill="#ffca62">#</text>
+<text x="238" y="363" fill="#ffca62">@</text>
+<text x="238" y="368" fill="#ffe697">#</text>
+<text x="242" y="348" fill="#ff8020">#</text>
+<text x="242" y="353" fill="#ffa437">#</text>
+<text x="242" y="358" fill="#ffa437">+</text>
+<text x="242" y="363" fill="#ffe697">#</text>
+<text x="242" y="368" fill="#ffe697">#</text>
+<text x="246" y="348" fill="#ff8020">*</text>
+<text x="246" y="353" fill="#ffa437">%</text>
+<text x="246" y="358" fill="#ffa437">+</text>
+<text x="246" y="363" fill="#ffca62">%</text>
+<text x="246" y="368" fill="#ffe697">#</text>
+<text x="250" y="358" fill="#ff8020">#</text>
+<text x="250" y="363" fill="#ffa437">#</text>
+<text x="250" y="368" fill="#ffca62">%</text>
+<text x="250" y="373" fill="#ffe697">#</text>
+<text x="254" y="368" fill="#ffa437">*</text>
+<text x="254" y="373" fill="#ffa437">+</text>
+<text x="258" y="373" fill="#ffa437">*</text>
+<text x="258" y="378" fill="#ffe697">#</text>
+<text x="262" y="368" fill="#ffa437">*</text>
+<text x="262" y="373" fill="#ffca62">*</text>
+<text x="262" y="378" fill="#ffe697">@</text>
+<text x="266" y="358" fill="#ffa437">+</text>
+<text x="266" y="363" fill="#ff8020">%</text>
+<text x="266" y="368" fill="#ffa437">+</text>
+<text x="266" y="373" fill="#ffa437">*</text>
+<text x="266" y="378" fill="#ffca62">%</text>
+<text x="266" y="383" fill="#ffe697">#</text>
+<text x="270" y="363" fill="#ff8020">#</text>
+<text x="270" y="368" fill="#ffa437">#</text>
+<text x="270" y="373" fill="#ffa437">%</text>
+<text x="270" y="378" fill="#ffca62">#</text>
+<text x="270" y="383" fill="#ffe697">%</text>
+<text x="274" y="378" fill="#ffa437">%</text>
+<text x="274" y="383" fill="#ffca62">@</text>
+<text x="274" y="388" fill="#ffe697">#</text>
+<text x="278" y="383" fill="#ffa437">#</text>
+<text x="278" y="388" fill="#ffca62">%</text>
+<text x="282" y="383" fill="#ffa437">%</text>
+<text x="282" y="388" fill="#ffa437">+</text>
+<text x="282" y="393" fill="#ffe697">@</text>
+<text x="286" y="378" fill="#ff8020">*</text>
+<text x="286" y="383" fill="#ffca62">%</text>
+<text x="286" y="388" fill="#ffca62">@</text>
+<text x="286" y="393" fill="#ffe697">%</text>
+<text x="290" y="383" fill="#ffa437">*</text>
+<text x="290" y="388" fill="#ffa437">*</text>
+<text x="290" y="393" fill="#ffca62">%</text>
+<text x="290" y="398" fill="#ffe697">.</text>
+<text x="294" y="393" fill="#ffa437">%</text>
+<text x="294" y="398" fill="#ffe697">%</text>
+<text x="298" y="398" fill="#ffca62">#</text>
+<text x="302" y="403" fill="#ffca62">*</text>
+</g>
+<g class="ksf-particles" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="6.6" aria-hidden="true">
+<g transform="translate(130 303)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="1.6s" begin="-0.00s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;1.0 -11.7;3 -26" dur="1.6s" begin="-0.00s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">.<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="1.6s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="1.6s" begin="-0.00s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(139 302)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="2.4s" begin="-0.37s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;2.8 -16.7;8 -37" dur="2.4s" begin="-0.37s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">:<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="2.4s" begin="-0.37s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="2.4s" begin="-0.37s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(148 300)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="4.8s" begin="-0.74s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;4.5 -21.6;13 -48" dur="4.8s" begin="-0.74s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">*<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="4.8s" begin="-0.74s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="4.8s" begin="-0.74s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(157 313)"><g opacity="0">
+<animate attributeName="opacity" values="0;.5;.35;0" keyTimes="0;.19;.60;1" dur="1.6s" begin="-1.11s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;2.1 -14.8;6 -33" dur="1.6s" begin="-1.11s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#a89a88">.<animate attributeName="fill" values="#a89a88;#b0a392;#817b72" dur="1.6s" begin="-1.11s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="1.6s" begin="-1.11s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(166 311)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="2.4s" begin="-1.48s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;3.8 -19.8;11 -44" dur="2.4s" begin="-1.48s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">+<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="2.4s" begin="-1.48s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="2.4s" begin="-1.48s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(175 324)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="4.8s" begin="-1.85s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;1.4 -13.1;4 -29" dur="4.8s" begin="-1.85s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">.<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="4.8s" begin="-1.85s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="4.8s" begin="-1.85s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(184 323)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="1.6s" begin="-0.62s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;3.1 -18.0;9 -40" dur="1.6s" begin="-0.62s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">.<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="1.6s" begin="-0.62s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="1.6s" begin="-0.62s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(193 336)"><g opacity="0">
+<animate attributeName="opacity" values="0;.5;.35;0" keyTimes="0;.19;.60;1" dur="2.4s" begin="-0.19s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;4.9 -22.9;14 -51" dur="2.4s" begin="-0.19s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#a89a88">.<animate attributeName="fill" values="#a89a88;#b0a392;#817b72" dur="2.4s" begin="-0.19s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="2.4s" begin="-0.19s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(202 334)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="4.8s" begin="-2.96s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;2.4 -16.2;7 -36" dur="4.8s" begin="-2.96s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">*<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="4.8s" begin="-2.96s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="4.8s" begin="-2.96s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(211 347)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="1.6s" begin="-0.13s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;4.2 -21.2;12 -47" dur="1.6s" begin="-0.13s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">-<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="1.6s" begin="-0.13s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="1.6s" begin="-0.13s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(220 346)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="2.4s" begin="-1.30s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;1.8 -14.4;5 -32" dur="2.4s" begin="-1.30s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">+<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="2.4s" begin="-1.30s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="2.4s" begin="-1.30s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(229 359)"><g opacity="0">
+<animate attributeName="opacity" values="0;.5;.35;0" keyTimes="0;.19;.60;1" dur="4.8s" begin="-4.07s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;3.5 -19.4;10 -43" dur="4.8s" begin="-4.07s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#a89a88">.<animate attributeName="fill" values="#a89a88;#b0a392;#817b72" dur="4.8s" begin="-4.07s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="4.8s" begin="-4.07s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(238 357)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="1.6s" begin="-1.24s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;1.0 -12.6;3 -28" dur="1.6s" begin="-1.24s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">.<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="1.6s" begin="-1.24s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="1.6s" begin="-1.24s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(247 370)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="2.4s" begin="-0.01s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;2.8 -17.6;8 -39" dur="2.4s" begin="-0.01s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">:<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="2.4s" begin="-0.01s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="2.4s" begin="-0.01s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(256 368)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="4.8s" begin="-0.38s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;4.5 -22.5;13 -50" dur="4.8s" begin="-0.38s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">*<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="4.8s" begin="-0.38s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="4.8s" begin="-0.38s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(265 382)"><g opacity="0">
+<animate attributeName="opacity" values="0;.5;.35;0" keyTimes="0;.19;.60;1" dur="1.6s" begin="-0.75s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;2.1 -15.8;6 -35" dur="1.6s" begin="-0.75s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#a89a88">.<animate attributeName="fill" values="#a89a88;#b0a392;#817b72" dur="1.6s" begin="-0.75s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="1.6s" begin="-0.75s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(274 380)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="2.4s" begin="-1.12s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;3.8 -20.7;11 -46" dur="2.4s" begin="-1.12s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">+<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="2.4s" begin="-1.12s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="2.4s" begin="-1.12s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(283 378)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="4.8s" begin="-1.49s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;1.4 -14.0;4 -31" dur="4.8s" begin="-1.49s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">.<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="4.8s" begin="-1.49s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="4.8s" begin="-1.49s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(292 391)"><g opacity="0">
+<animate attributeName="opacity" values="0;.9;.7;0" keyTimes="0;.19;.60;1" dur="1.6s" begin="-0.26s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;3.1 -18.9;9 -42" dur="1.6s" begin="-0.26s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#ffca62">.<animate attributeName="fill" values="#ffca62;#ff8020;#a49280" dur="1.6s" begin="-0.26s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="1.6s" begin="-0.26s" repeatCount="indefinite"/></text></g></g>
+<g transform="translate(301 390)"><g opacity="0">
+<animate attributeName="opacity" values="0;.5;.35;0" keyTimes="0;.19;.60;1" dur="2.4s" begin="-2.23s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;4.9 -12.2;14 -27" dur="2.4s" begin="-2.23s" repeatCount="indefinite"/>
+<text x="0" y="0" fill="#a89a88">.<animate attributeName="fill" values="#a89a88;#b0a392;#817b72" dur="2.4s" begin="-2.23s" repeatCount="indefinite"/><animate attributeName="font-size" values="6.6;6.6;4.5" dur="2.4s" begin="-2.23s" repeatCount="indefinite"/></text></g></g>
+</g>
+<!-- KNIGHT_SOUL_FIRE_END -->
 </svg>
