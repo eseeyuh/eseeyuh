@@ -1,18 +1,12 @@
-# Hi, I'm Daryn Shaidarov 👋
+# Daryn Shaidarov
 
-### Machine Learning Engineer · Applied AI
-
-I build machine learning systems that combine model evaluation,
-explainability and reliable application engineering.
-
-MSc Machine Learning & Artificial Intelligence  
-London, United Kingdom  
-[LinkedIn](https://www.linkedin.com/in/daryn-shaidarov-a968382a1/)
+Machine Learning Engineer · Applied AI
 
 <div align="center">
-  <img src="output/mandarin-island.gif" width="500" alt="Pixel Mandarin Island" />
-  <p>Growing with every commit 🌱</p>
+  <img src="./assets/knight-terminal.svg" width="860" alt="A knight rendered in text characters beside Daryn's machine learning profile" />
 </div>
+
+[LinkedIn](https://www.linkedin.com/in/daryn-shaidarov-a968382a1/) · [GitHub](https://github.com/eseeyuh)
 
 ## Tech Stack
 
@@ -34,23 +28,19 @@ London, United Kingdom
 
 ### [Explainable Pneumonia Triage](https://github.com/eseeyuh/pneumonia-xai-detector)
 
-DenseNet-121, Grad-CAM and MC-Dropout with
-patient-level evaluation, FastAPI and Streamlit.
+DenseNet-121, Grad-CAM and MC-Dropout with patient-level evaluation, FastAPI and Streamlit.
 
 ### [Sepsis Prediction](https://github.com/eseeyuh/sepsis-prediction-msc)
 
-Early sepsis prediction from 40,336 ICU stays using
-LightGBM, calibration, conformal prediction and SHAP.
+Early sepsis prediction from 40,336 ICU stays using LightGBM, calibration, conformal prediction and SHAP.
 
 ### [Construction Document Assistant](https://github.com/eseeyuh/construction-doc-assistant)
 
-Document intelligence using FastAPI, PostgreSQL,
-pgvector and source-linked LLM responses.
+Document intelligence using FastAPI, PostgreSQL, pgvector and source-linked LLM responses.
 
 ### [CourseFlow](https://github.com/eseeyuh/courseflow)
 
-An academic document intelligence prototype with
-hybrid retrieval, evidence validation and planning.
+An academic document intelligence prototype with hybrid retrieval, evidence validation and planning.
 
 ## Focus Areas
 
@@ -59,7 +49,3 @@ hybrid retrieval, evidence validation and planning.
 - LLM Applications and RAG
 - Model Evaluation and Deployment
 - Backend Engineering
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/daryn-shaidarov-a968382a1/)
