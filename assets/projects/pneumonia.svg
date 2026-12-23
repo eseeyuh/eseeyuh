@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="75" viewBox="0 0 860 75" role="img" aria-labelledby="title desc">
+<title id="title">Explainable Pneumonia Triage</title>
+<desc id="desc">DenseNet-121, Grad-CAM and MC-Dropout with patient-level evaluation. Computer Vision / Healthcare.</desc>
+<style>
+@media (prefers-color-scheme: light) {
+  .accent { fill: #176447; }
+  .muted { fill: #52685e; }
+  .body { fill: #263a30; }
+  .rule { stroke: #bdcfc5; }
+}
+</style>
+<g font-family="DejaVu Sans Mono, Consolas, monospace">
+<text class="muted" fill="#78958b" x="8" y="25" font-size="14">01 /</text>
+<text class="accent" fill="#83ddbd" x="60" y="25" font-size="18" font-weight="bold">Explainable Pneumonia Triage</text>
+<text class="muted" fill="#78958b" x="848" y="25" font-size="13" text-anchor="end">Computer Vision / Healthcare</text>
+<text class="body" fill="#d7e5df" x="60" y="49" font-size="13">DenseNet-121, Grad-CAM and MC-Dropout with patient-level evaluation.</text>
+<path class="rule" d="M 8 69 H 848" fill="none" stroke="#303b35" stroke-width="1"/>
+</g>
+</svg>

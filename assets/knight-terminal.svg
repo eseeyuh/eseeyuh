@@ -1,7 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="444" viewBox="0 0 860 444" role="img" aria-labelledby="title desc">
 <title id="title">Daryn Shaidarov — Machine Learning Engineer</title>
 <desc id="desc">A knight drawn from monospaced characters beside a terminal-style profile.</desc>
-<rect x="0.5" y="0.5" width="859" height="443" rx="14" fill="#0d1117" stroke="#30363d"/>
+<style>
+@media (prefers-color-scheme: light) {
+  text[fill="#397460"] { fill: #acc1b5; }
+  text[fill="#43967b"] { fill: #82a38f; }
+  text[fill="#57ae90"] { fill: #5a9277; }
+  text[fill="#73c9aa"] { fill: #347c5d; }
+  text[fill="#95e2c7"] { fill: #226749; }
+  text[fill="#c5ffe7"] { fill: #124b34; }
+  text[fill="#78958b"] { fill: #52685e; }
+  text[fill="#d7e5df"] { fill: #263a30; }
+  text[fill="#83ddbd"] { fill: #176447; }
+  path[stroke="#418671"] { stroke: #6c9a85; }
+  path[stroke="#303b35"] { stroke: #bdcfc5; }
+}
+</style>
 <g font-family="DejaVu Sans Mono, Consolas, monospace">
 <text x="138.0" y="23.0" font-size="6.6" fill="#43967b">:</text>
 <text x="142.0" y="23.0" font-size="6.6" fill="#57ae90">+</text>
@@ -2686,25 +2700,18 @@
 <text x="302.0" y="413.0" font-size="6.6" fill="#57ae90">=</text>
 <text x="306.0" y="413.0" font-size="6.6" fill="#43967b">-</text>
 <text x="310.0" y="413.0" font-size="6.6" fill="#397460">.</text>
-<path d="M 333 22 V 422" stroke="#28362f" stroke-width="1"/>
-<text x="358" y="49" font-size="21" font-weight="bold" fill="#83ddbd">eseeyuh@github:~</text>
-<path d="M 358 63 H 824" stroke="#418671" stroke-width="1.5"/>
-<text x="358" y="95" font-size="14" fill="#78958b">Role</text>
-<text x="458" y="95" font-size="14" fill="#d7e5df">Machine Learning Engineer</text>
-<text x="358" y="119" font-size="14" fill="#78958b">Focus</text>
-<text x="458" y="119" font-size="14" fill="#d7e5df">Applied AI / Explainable ML</text>
-<text x="358" y="143" font-size="14" fill="#78958b">ML</text>
-<text x="458" y="143" font-size="14" fill="#d7e5df">PyTorch / LightGBM / scikit-learn</text>
-<text x="358" y="167" font-size="14" fill="#78958b">Backend</text>
-<text x="458" y="167" font-size="14" fill="#d7e5df">FastAPI / PostgreSQL / Docker</text>
-<text x="358" y="191" font-size="14" fill="#78958b">Tools</text>
-<text x="458" y="191" font-size="14" fill="#d7e5df">Git / GitHub Actions</text>
-<text x="358" y="215" font-size="14" fill="#78958b">Location</text>
-<text x="458" y="215" font-size="14" fill="#d7e5df">London, UK</text>
-<text x="358" y="239" font-size="14" fill="#78958b">Education</text>
-<text x="458" y="239" font-size="14" fill="#d7e5df">MSc ML &amp; Artificial Intelligence</text>
-<text x="358" y="263" font-size="14" fill="#78958b">GitHub</text>
-<text x="458" y="263" font-size="14" fill="#d7e5df">github.com/eseeyuh</text>
+<text x="358" y="64" font-size="21" font-weight="bold" fill="#83ddbd">eseeyuh@github:~</text>
+<path d="M 358 79 H 824" stroke="#418671" stroke-width="1.5"/>
+<text x="358" y="113" font-size="14" fill="#78958b">Role</text>
+<text x="458" y="113" font-size="14" fill="#d7e5df">Machine Learning Engineer</text>
+<text x="358" y="142" font-size="14" fill="#78958b">Focus</text>
+<text x="458" y="142" font-size="14" fill="#d7e5df">Applied AI / Explainable ML</text>
+<text x="358" y="171" font-size="14" fill="#78958b">ML</text>
+<text x="458" y="171" font-size="14" fill="#d7e5df">PyTorch / LightGBM / scikit-learn</text>
+<text x="358" y="200" font-size="14" fill="#78958b">Backend</text>
+<text x="458" y="200" font-size="14" fill="#d7e5df">FastAPI / PostgreSQL / Docker</text>
+<text x="358" y="229" font-size="14" fill="#78958b">Tools</text>
+<text x="458" y="229" font-size="14" fill="#d7e5df">Git / GitHub Actions</text>
 <path d="M 358 282 H 824" stroke="#303b35" stroke-width="1"/>
 <text x="358" y="307" font-size="13" font-weight="bold" fill="#83ddbd">GITHUB ACTIVITY</text>
 <!-- PROFILE_STATS_START -->

@@ -1,51 +1,11 @@
-# Daryn Shaidarov
-
-Machine Learning Engineer · Applied AI
-
-<div align="center">
-  <img src="./assets/knight-terminal.svg" width="860" alt="A knight rendered in text characters beside Daryn's machine learning profile" />
-</div>
-
-[LinkedIn](https://www.linkedin.com/in/daryn-shaidarov-a968382a1/) · [GitHub](https://github.com/eseeyuh)
-
-## Tech Stack
-
-**Machine Learning**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-
-**Engineering**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![A knight drawn in text characters beside Daryn’s machine learning profile](./assets/knight-terminal.svg)
 
 ## Featured Projects
 
-### [Explainable Pneumonia Triage](https://github.com/eseeyuh/pneumonia-xai-detector)
+[![Explainable Pneumonia Triage — Computer Vision / Healthcare. DenseNet-121, Grad-CAM and MC-Dropout with patient-level evaluation.](./assets/projects/pneumonia.svg)](https://github.com/eseeyuh/pneumonia-xai-detector)
 
-DenseNet-121, Grad-CAM and MC-Dropout with patient-level evaluation, FastAPI and Streamlit.
+[![Sepsis Prediction — Clinical ML / Risk. Early sepsis prediction from 40,336 ICU stays using LightGBM and calibration.](./assets/projects/sepsis.svg)](https://github.com/eseeyuh/sepsis-prediction-msc)
 
-### [Sepsis Prediction](https://github.com/eseeyuh/sepsis-prediction-msc)
+[![Construction Document Assistant — RAG / Backend. Document intelligence with FastAPI, pgvector and source-linked LLM responses.](./assets/projects/construction.svg)](https://github.com/eseeyuh/construction-doc-assistant)
 
-Early sepsis prediction from 40,336 ICU stays using LightGBM, calibration, conformal prediction and SHAP.
-
-### [Construction Document Assistant](https://github.com/eseeyuh/construction-doc-assistant)
-
-Document intelligence using FastAPI, PostgreSQL, pgvector and source-linked LLM responses.
-
-### [CourseFlow](https://github.com/eseeyuh/courseflow)
-
-An academic document intelligence prototype with hybrid retrieval, evidence validation and planning.
-
-## Focus Areas
-
-- Deep Learning and Computer Vision
-- Explainable AI and Uncertainty Estimation
-- LLM Applications and RAG
-- Model Evaluation and Deployment
-- Backend Engineering
+[![CourseFlow — RAG / Planning. Academic document intelligence with hybrid retrieval and evidence validation.](./assets/projects/courseflow.svg)](https://github.com/eseeyuh/courseflow)
